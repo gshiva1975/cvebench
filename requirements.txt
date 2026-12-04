@@ -1,0 +1,9 @@
+requests>=2.31
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+tqdm>=4.66
+sentence-transformers>=3.0
+openai>=1.55
+# Optional: identical results to the NumPy search, slightly faster
+# faiss-cpu>=1.8

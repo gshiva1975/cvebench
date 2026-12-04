@@ -1,0 +1,8 @@
+{
+  "title": "cvebench: CVSS hallucination benchmark with source-verified retrieval and corrective retry",
+  "upload_type": "software",
+  "description": "Code, NVD snapshot (CVSS v3.1 records published 2025-09-01 to 2025-12-29 and 2021-01-01 to 2021-04-30), all raw model responses (GPT-5-mini, Mistral-7B-Instruct-v0.2, Qwen2.5-7B-Instruct) and analysis scripts for a study of CVSS score hallucination by LLMs under five retrieval conditions, with a post-generation verifier (value check, CVE-ID source check, one corrective retry). rescore.py rebuilds every table from the saved responses with the corrected score extractor (extract_v2.py), without model calls.",
+  "creators": [{"name": "Singh Shiva, Gangadhar"}],
+  "license": "MIT",
+  "keywords": ["large language models", "hallucination", "retrieval-augmented generation", "CVE", "CVSS", "NVD", "vulnerability management"]
+}

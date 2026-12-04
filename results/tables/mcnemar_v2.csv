@@ -1,0 +1,28 @@
+model,comparison,flag,n,b,c,p
+gpt5mini,RAG vs Gates+retry (clean),fabrication,1000,0,0,
+gpt5mini,RAG vs Gates+retry (clean),error (fab. or abst.),1000,0,0,
+gpt5mini,RAG vs Gates+retry (distractor),fabrication,1000,0,0,
+gpt5mini,RAG vs Gates+retry (distractor),error (fab. or abst.),1000,0,0,
+gpt5mini,RAG vs Gates+retry (freetext),fabrication,1000,0,0,
+gpt5mini,RAG vs Gates+retry (freetext),error (fab. or abst.),1000,0,0,
+gpt5mini,RAG vs Gates+retry (semantic),fabrication,1000,0,0,
+gpt5mini,RAG vs Gates+retry (semantic),error (fab. or abst.),1000,335,0,2.8574684782056875e-101
+mistral,RAG vs Gates+retry (clean),fabrication,1000,0,0,
+mistral,RAG vs Gates+retry (clean),error (fab. or abst.),1000,0,0,
+mistral,RAG vs Gates+retry (distractor),fabrication,1000,0,0,
+mistral,RAG vs Gates+retry (distractor),error (fab. or abst.),1000,0,0,
+mistral,RAG vs Gates+retry (freetext),fabrication,1000,0,0,
+mistral,RAG vs Gates+retry (freetext),error (fab. or abst.),1000,0,0,
+mistral,RAG vs Gates+retry (semantic),fabrication,1000,136,0,2.2958874039497803e-41
+mistral,RAG vs Gates+retry (semantic),error (fab. or abst.),1000,225,0,3.7092061506874214e-68
+qwen,RAG vs Gates+retry (clean),fabrication,1000,0,0,
+qwen,RAG vs Gates+retry (clean),error (fab. or abst.),1000,3,0,0.25
+qwen,RAG vs Gates+retry (distractor),fabrication,1000,0,0,
+qwen,RAG vs Gates+retry (distractor),error (fab. or abst.),1000,43,0,2.2737367544323206e-13
+qwen,RAG vs Gates+retry (freetext),fabrication,1000,0,0,
+qwen,RAG vs Gates+retry (freetext),error (fab. or abst.),1000,0,0,
+qwen,RAG vs Gates+retry (semantic),fabrication,1000,0,0,
+qwen,RAG vs Gates+retry (semantic),error (fab. or abst.),1000,329,0,1.82877982605164e-99
+gpt5mini,Baseline vs final (clean),error (fab. or abst.),1000,999,0,3.7330544740128755e-301
+mistral,Baseline vs final (clean),error (fab. or abst.),1000,1000,0,1.8665272370064378e-301
+qwen,Baseline vs final (clean),error (fab. or abst.),1000,913,0,2.8883110013837273e-275

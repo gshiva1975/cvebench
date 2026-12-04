@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "cvebench: CVSS hallucination benchmark with source-verified retrieval and corrective retry"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+authors:
+  - family-names: "Singh Shiva"
+    given-names: "Gangadhar"
+keywords:
+  - large language models
+  - hallucination
+  - retrieval-augmented generation
+  - CVE
+  - CVSS
+  - NVD
+  - vulnerability management
