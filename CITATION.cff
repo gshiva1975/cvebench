@@ -4,6 +4,8 @@ title: "cvebench: CVSS hallucination benchmark with source-verified retrieval an
 version: 1.0.0
 date-released: 2026-12-04
 license: MIT
+doi: 10.5281/zenodo.24817402
+repository-code: "https://github.com/gshiva1975/cvebench"
 authors:
   - family-names: "Singh Shiva"
     given-names: "Gangadhar"

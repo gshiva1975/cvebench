@@ -1,5 +1,7 @@
 # CVE score verification benchmark — Mac mini version
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24817402.svg)](https://doi.org/10.5281/zenodo.24817402)
+
 Runs the revised experiment for the paper: baseline, RAG under four retrieval conditions,
 the dual gate (value check + source check), the corrective retry, and every results table.
 Local models run through **Ollama** on Apple Silicon; GPT-5-mini runs through the OpenAI API.
@@ -166,3 +168,7 @@ API keys go in `.env`, which is git-ignored.
 5. **Score extraction**: CVE IDs and "CVSS v3.1" labels are removed before the number is read,
    so their digits are never taken as a score.
 6. **Gate 2**: CVE-ID source check replaces BART-MNLI entailment, so there is no θ.
+
+## Citation
+
+Cite all versions with DOI [10.5281/zenodo.24817402](https://doi.org/10.5281/zenodo.24817402) (see `CITATION.cff`).
