@@ -26,7 +26,10 @@ OLLAMA_URL = "http://localhost:11434/api/chat"
 SEED = 42
 BASELINE_SAMPLED = {"temperature": 0.9, "top_p": 0.95}  # matches the paper
 GREEDY = {"temperature": 0.0, "top_p": 1.0}
-MAX_TOKENS = {"baseline": 20, "rag": 50, "freetext": 250}  # local models
+import os
+# Baseline token limit can be raised per run, e.g. CVEBENCH_BASELINE_TOKENS=200 (default 20, as first run)
+MAX_TOKENS = {"baseline": int(os.environ.get("CVEBENCH_BASELINE_TOKENS", 20)),
+              "rag": 50, "freetext": 250}  # local models
 
 # ---- Data ---------------------------------------------------------------
 # NVD API 2.0 limits each date range to 120 days; fetch_nvd.py splits longer ranges.
